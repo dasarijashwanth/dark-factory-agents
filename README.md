@@ -1,11 +1,8 @@
-# Dark Factory Agents
+# Dark Factory
+3 agents: Planner, Builder, Checker. Secret task ready.
+Run: python app.py "my app"
+Test: python -m pytest tests -q
 
-Dark Factory Agents is a project under development.
 
-## Overview
 
-This repository will contain the Dark Factory Agents project, including its source code and documentation as development progresses.
 
-## Status
-
-Under development — documentation and setup instructions will be added as the project takes shape.
